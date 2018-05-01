@@ -1,6 +1,6 @@
 # Welcome to the Auth0 wiki!
 
-This wiki will cover detailed information about integration [Auth0](https://auth0.com/) with ASP.NET Core.
+This wiki will cover detailed information about integration [Auth0](https://auth0.com/) with ASP.NET Core 2.1.
 
 ## Getting Started
 
