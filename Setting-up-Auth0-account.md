@@ -1,5 +1,3 @@
-# Setting up Auth0 account
-
 Before you start you need Auth0 account. If you don't have one, go to [https://auth0.com/signup](https://auth0.com/signup) and sign up. There is a _Free_ pricing plan.  
 
 ## What is Auth0?
