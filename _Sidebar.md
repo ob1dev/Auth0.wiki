@@ -5,5 +5,8 @@
 1. [[Creating Application in Auth0 dashboard]]
 1. [[Setting up ASP.NET Core WebApp]]
    - [[ASP.NET Core Init]]
+   - [[ASP.NET Core AppSettings]]
+   - [[ASP.NET Core Middleware]]
+   - [[ASP.NET Core Login]]
 1. [[Creating API in Auth0 dashboard]]
 1. [[Setting up ASP.NET Core WebAPI]]
