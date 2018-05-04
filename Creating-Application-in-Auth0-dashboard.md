@@ -1,5 +1,3 @@
-# Creating Application in Auth0 dashboard
-
 An Auth0 application will represent the Web App (blue box below) and allow use of Auth0 for authentication. 
 
 ![Auth0 and Web App](https://github.com/olegburov/Auth0/blob/master/img/Auth0-WebApp.png)
