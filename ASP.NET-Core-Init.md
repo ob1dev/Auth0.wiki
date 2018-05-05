@@ -12,7 +12,7 @@ In the dialog box `New ASP.NET Core Web Application`, use the template `Web Appl
 
 ![Auth0 and Web App](img/VS-Init-02.png)
 
-> <p>NOTE</p>
+> <p>**NOTE**</p>
 > Keep the Authentication settings with the default value of `No Authentication`. You will bring all necessary components later.
 
 ## What's next?
