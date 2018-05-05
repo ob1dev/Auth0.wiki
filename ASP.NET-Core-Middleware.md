@@ -100,7 +100,7 @@ public void ConfigureServices(IServiceCollection services)
 }
 ```
 
-### Step 4 Enable Authentication
+### Enable Authentication
 
 In the file `Startup.cs`, modify the method `Configure` as shown below.
 
