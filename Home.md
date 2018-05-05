@@ -17,4 +17,4 @@ The solution will include ASP.NET Core Web Application (blue box) and ASP.NET Co
    - [[ASP.NET Core Middleware]]
    - [[ASP.NET Core Login]]
 1. [[Creating API in Auth0 dashboard]]
-1. [[Setting up ASP.NET Core WebAPI]]
+1. [[Setting up ASP.NET Core WebApi]]
