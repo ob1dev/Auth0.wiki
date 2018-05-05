@@ -2,7 +2,7 @@
 
 This wiki will cover detailed information about integration [Auth0](https://auth0.com/) with [ASP.NET Core 2.1](https://docs.microsoft.com/en-us/aspnet/core/).
 
-The solution will include ASP.NET Core Web Application (Blue box) and ASP.NET Core Web API (Green box). The authentication and authorization will be handled by Auth0 (Orange box).
+The solution will include ASP.NET Core Web Application (Blue box) and ASP.NET Core Web API (green box). The authentication and authorization will be handled by Auth0 (orange box).
 
 ![Auth0 and Web App](img/Schema.png)
 
@@ -12,5 +12,9 @@ The solution will include ASP.NET Core Web Application (Blue box) and ASP.NET Co
 1. [[Setting up Auth0 account]]
 1. [[Creating Application in Auth0 dashboard]]
 1. [[Setting up ASP.NET Core WebApp]]
+   - [[ASP.NET Core Init]]
+   - [[ASP.NET Core AppSettings]]
+   - [[ASP.NET Core Middleware]]
+   - [[ASP.NET Core Login]]
 1. [[Creating API in Auth0 dashboard]]
-1. [[Setting up ASP.NET Core WebAPI]] 
+1. [[Setting up ASP.NET Core WebAPI]]
