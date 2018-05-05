@@ -4,7 +4,7 @@ An Auth0 application will represent the Web App (blue box below) and allow use o
 
 ### Step 1 Create Auth0 Application 
 
-To create Auth0 application, log in to Auth0 dashboard and navigate to URL https://manage.auth0.com/. Then go to the section _Applications_ at the right menu. Click the button _+ Create Application_.
+To create Auth0 application, log in to Auth0 dashboard at the URL https://manage.auth0.com/. Then go to the section _Applications_ at the right menu. Click the button _+ Create Application_.
 
 ![Create Auth0 App](img/Auth0-Init.PNG)
 
@@ -28,3 +28,7 @@ When you get done with those fields, copy and save values of the following field
 * **Client Secret**: `uhPo80PC1GB3ZJsIzbO61-DDmUjb3W6BNtOZpBeSUmsthosE_9zdrz2GY73OCdTg`
 
 ![Domain, Client ID and Client Secret](img/Auth0-Settings-02.png)
+
+## What's next?
+
+[[Setting up ASP.NET Core WebApp]]
