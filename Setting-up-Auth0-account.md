@@ -3,3 +3,7 @@ Before you start you need Auth0 account. If you don't have one, go to [https://a
 ## What is Auth0?
 
 Auth0 is an Identity-as-a-Service (IDaaS) provider. Auth0 provides customers with a Universal Identity Platform for their web, mobile, IoT, and internal applications.
+
+## What's next?
+
+[[Creating Application in Auth0 dashboard]]
