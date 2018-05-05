@@ -20,7 +20,6 @@ public class AccountController : Controller
   }
 
   [HttpGet]
-  [Authorize]
   public async Task Signout()
   {
     await HttpContext.SignOutAsync("Auth0", new AuthenticationProperties
