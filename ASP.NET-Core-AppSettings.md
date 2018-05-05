@@ -6,7 +6,7 @@ In the files `appsettings.json` and `appsettings.Development.json`, add the foll
 
 ```json
 {
-  ...
+  // ...
   "Auth0": {
     "Domain": "olegburov.auth0.com",
     "ClientId": "vRmDy1JB5sN1j6OqyKP5obij6C4s6BcW",
