@@ -33,7 +33,7 @@ public class AccountController : Controller
 ```
 
 > **<p>NOTE</p>**
-> In the method `Startup.ConfigureServices`, I set the option `LoginPath` to value `/Account/Signin`. That's because the default path is `/Account/Login`.
+> In the method `Startup.ConfigureServices`, I set the option `LoginPath` to value `/Account/Signin`. That's because the default path is `/Account/Login`, but I need it to be `/Account/Signin`.
 
 #### Add Partial View
 
