@@ -1,5 +1,20 @@
-In Visual Studio 2017, create a new project `ASP.NET Core Web Application project` using the template `Web Application (Model-View-Controller)`.
+Before you get started, make sure you have Visual Studio 2017 `v15.7.0` or higher and ASP.NET Core 2.1 with .NET Core 2.1. Both come with `.NET Core SDK 2.1.300-preview2` or higher.
 
-Keep the Authentication settings with the default value of `No Authentication`.
+You can download Visual Studio and .NET Core SDK here https://www.microsoft.com/net/download/windows
 
-In my case it's `OneGit.Web`, which you can find [here](https://github.com/olegburov/Auth0/tree/master/src/OneGit.Web)
+## Visual Studio
+
+In Visual Studio 2017, create a new project `ASP.NET Core Web Application`.
+
+![Auth0 and Web App](img/VS-Init-01.png)
+
+In the dialog box `New ASP.NET Core Web Application`, use the template `Web Application (Model-View-Controller)`.
+
+![Auth0 and Web App](img/VS-Init-02.png)
+
+> <p>NOTE</p>
+> Keep the Authentication settings with the default value of `No Authentication`. You will bring all necessary components later.
+
+## What's next?
+
+[[ASP.NET-Core-AppSettings]]
