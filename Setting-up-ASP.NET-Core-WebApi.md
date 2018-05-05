@@ -1,4 +1,4 @@
-Now you need to create the Web API (green box below) and wire it up with Auth0 (orange box below). 
+Now you need to create the Web API (green box) and wire it up with Auth0 (orange box). 
 
 ![Auth0 and Web App](img/Auth0-WebApi.png)
 
