@@ -1,4 +1,4 @@
-Now you need to create the Web App (blue box below) and wire it up with Auth0 (orange box below). 
+Now you need to create the Web App (blue box) and wire it up with Auth0 (orange box). 
 
 ![Auth0 and Web App](img/Auth0-WebApp.png)
 
@@ -15,3 +15,7 @@ For more information see [[ASP.NET Core Init]]
 ### Step 4 Add Login feature
 
 ### Step 4 Add Profile feature
+
+## What's next?
+
+[[Creating API in Auth0 dashboard]]
