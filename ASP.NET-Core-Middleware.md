@@ -64,14 +64,6 @@ public void ConfigureServices(IServiceCollection services)
 
     options.Scope.Clear();
     options.Scope.Add("openid");
-    options.Scope.Add("profile");
-    options.Scope.Add("email");
-
-    options.TokenValidationParameters = new TokenValidationParameters
-    {
-      NameClaimType = "nickname",
-      RoleClaimType = "https://schemas.quickstarts.com/roles"
-    };
 
     options.CallbackPath = new PathString("/signin-auth0");
     options.ClaimsIssuer = "Auth0";
