@@ -1,4 +1,8 @@
-Before you start you need Auth0 account. If you don't have one, go to [https://auth0.com/signup](https://auth0.com/signup) and sign up. There is a _Free_ pricing plan.  
+Before you start you need Auth0 account. If you don't have one, go to [https://auth0.com/signup](https://auth0.com/signup) and sign up. There is a _Free_ pricing plan.
+
+Moreover, you can participate in the Open Source Program (if you qualified) and get all the features for free.
+
+![Auth0 and Web App](img/Auth-Pricing.png)
 
 ## What is Auth0?
 
