@@ -18,10 +18,10 @@ In the files `appsettings.json` and `appsettings.Development.json`, add the foll
 
 You might want to check the file `launchSettings.json` under the node `Properties` in Visual Studio, to find out what's the host and port are when lunching the Web App.
 
-> <p>**NOTE**</p>
+> **<p>NOTE</p>**
 > If running the project locally the file `appsettings.Development.json` is used, because of the environment variable `ASPNETCORE_ENVIRONMENT=Development`, which is defined in the section `Debug` under the project's properties.
 
-> <p>**NOTE**</p>
+> **<p>NOTE</p>**
 > You can also enable the [User Secret](https://docs.microsoft.com/en-us/aspnet/core/security/app-secrets) feature, which creates the file `secrets.json` locally. Whatever you put inside overwrites the same values in the file `appsettings.json` or `appsettings.Development.json`.
 
 If you're going to deploy the Web App to [Azure App Service](https://azure.microsoft.com/en-us/services/app-service/) as I did, mostlikely you need to overwrite some of the above settings with specific values for your _PRODUCTION_ deployment.
