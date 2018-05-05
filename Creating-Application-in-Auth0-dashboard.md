@@ -1,4 +1,4 @@
-An Auth0 application will represent the Web App (blue box below) and allow use of Auth0 for authentication. 
+An Auth0 application will represent the Web App (blue box) and allow use of Auth0 for authentication. 
 
 ![Auth0 and Web App](img/Auth0-WebApp.png)
 
