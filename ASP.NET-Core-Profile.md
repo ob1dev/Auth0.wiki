@@ -20,11 +20,11 @@ Previously the Web App asked Auth0 for the scope `openid` only. As a result, it 
 > You can read more about JWT [here](https://jwt.io/), as well as decode a token. 
 
 > **<p>NOTE</p>**
-> For more information about Auth0 ID Token wrapped into JWT, read here [here](https://auth0.com/docs/tokens/id-token#id-token-payload).
+> For more information about Auth0 ID Token wrapped into JWT, read [here](https://auth0.com/docs/tokens/id-token#id-token-payload).
 
 ## Visual Studio
 
-### Add profile and email scopes
+### Add Scopes
 
 Now we need the Web App to ask for additional scopes such as `profile` and `email`. As a result, the token `id_token` will contain the following claims in addition to the `iss`, `sub`, `aud`, `exp` and `iat` ones.
 
@@ -165,7 +165,6 @@ Modify the class `AccountController` under the folder `Controllers`, by adding a
 public class AccountController : Controller
 {
 ...
-
   [HttpGet]
   public async Task<IActionResult> Profile()
   {
