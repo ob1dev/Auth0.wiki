@@ -37,7 +37,7 @@ public class AccountController : Controller
 
 #### Add Partial View
 
-Create a new partial view `_LoginPartial` under the folder `Views\Shared`, to render Log in and Log out links/buttons.
+Create a new partial view `_LoginPartial` under the folder `Views\Shared`, to render Sign in and Sign out links/buttons.
 
 ```html
 @using Microsoft.AspNetCore.Authentication
