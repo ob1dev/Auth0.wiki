@@ -62,12 +62,20 @@ else
 Modify the view `_Layout` under the folder `Views\Shared`, to insert the partial view `_LoginPartial`.
 
 ```html
-<div class="navbar-collapse collapse">
-  <ul class="nav navbar-nav">
-  ...
-  </ul>
-  @await Html.PartialAsync("_LoginPartial")
-</div>
+    <div class="navbar-collapse collapse">
+      <ul class="nav navbar-nav">
+      ...
+      </ul>
+      @await Html.PartialAsync("_LoginPartial")
+    </div>
+  </div>
+</nav>
+<div class="container body-content">
+  @RenderBody()
+  <hr />
+  <footer>
+    <p>&copy; 2018 - OneGit</p>
+  </foote
 ```
 
 ## What's next?
