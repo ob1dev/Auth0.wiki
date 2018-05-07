@@ -23,7 +23,7 @@ You might want to check the file `launchSettings.json` under the node `Propertie
 > **<p>NOTE</p>**
 > You can also enable the [User Secret](https://docs.microsoft.com/en-us/aspnet/core/security/app-secrets) feature, which creates the file `secrets.json` locally. Whatever you put inside overwrites the same values in the file `appsettings.json` or `appsettings.Development.json`.
 
-If you're going to deploy the Web App to [Azure App Service](https://azure.microsoft.com/en-us/services/app-service/) as I did, mostlikely you need to overwrite some of the above settings with specific values for your _PRODUCTION_ deployment.
+If you're going to deploy the Web App to [Azure App Service](https://azure.microsoft.com/en-us/services/app-service/) as I did, most likely you need to overwrite some of the above settings with specific values for your _PRODUCTION_ deployment.
 
 Pay attention to the syntax for the field `Name`. It's `{Section-Name}:{Setting-Name}`. For example, if you want to overwrite the setting `Domain` under the section `Auth0`, you must put it as `Auth0:Domain` and then its value in a dedicated field.
 
