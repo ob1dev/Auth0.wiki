@@ -2,13 +2,13 @@ An Auth0 API will represent the Web API (green box) and allow use of Auth0 for a
 
 ![Auth0 and Web App](img/Auth0-WebApi.png)
 
-### Step 1
+### Step 1: Comming soon
 
-### Step 2 
+### Step 2: Comming soon
 
-### Step 3 
+### Step 3: Comming soon
 
-### Step 4 
+### Step 4: Comming soon
 
 ## What's next?
 

@@ -2,7 +2,7 @@ An Auth0 application will represent the Web App (blue box) and allow use of Auth
 
 ![Auth0 and Web App](img/Auth0-WebApp.png)
 
-### Step 1 Create Auth0 Application 
+### Step 1: Create Auth0 Application 
 
 To create Auth0 application, log in to Auth0 [Dashboard](https://auth0.com/docs/dashboard) at the URL https://manage.auth0.com/. Then go to the section _Applications_ at the right menu. Click the button _+ Create Application_.
 
@@ -10,7 +10,7 @@ To create Auth0 application, log in to Auth0 [Dashboard](https://auth0.com/docs/
 
 After a new application is created, switch to the tab _Settings_.
 
-### Step 2 Configure Auth0 Application
+### Step 2: Configure Auth0 Application
 
 In the tab _Settings_, you can change such fields as _Name_, _Description_, _Application Logo_ etc. But to move forward we need to configure the fields _Allowed Callback URLs_ and _Allowed Logout URLs_.
 
