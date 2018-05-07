@@ -133,7 +133,7 @@ public class UserProfileModel
 
 ### Add View
 
-Create a new partial view `Profile` under the folder `Views\Account`, to render a user's profile.
+Create a new view `Profile` under the folder `Views\Account`, to render a user's profile.
 
 ```html
 @model OneGit.Web.Models.UserProfileModel
