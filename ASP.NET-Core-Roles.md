@@ -10,16 +10,16 @@ I used a hardcoded list of the roles `viewer`, `editor` and `admin`. And I assig
 | editor@olegburov.com | `editor` |
 | admin@olegburov.com  | `admin`  |
 
-To keep information which role(s) is assigned to the above users, you will use Auth0's [Metadata](https://auth0.com/docs/metadata).
+To keep information which role(s) is assigned to the above users, you will use Auth0 [Metadata](https://auth0.com/docs/metadata).
 
 > **<p>IMPORTANT</p>**
-> You don't have to hardcode users and/or roles. In Auth0 you can dynamically create custom roles and assign them to users using Auth0's [Rules](https://auth0.com/docs/rules) or [Management API](https://auth0.com/docs/metadata/apis).
+> You don't have to hardcode users and/or roles. In Auth0 you can dynamically create custom roles and assign them to users using Auth0 [Rules](https://auth0.com/docs/rules) or [Management API](https://auth0.com/docs/metadata/apis).
 
 ## Auth0 Dashboard
 
 ### Users and Roles
 
-Log in to Auth0's [Dashboard](https://manage.auth0.com/), and then go to the section _Users_ at the right menu. Click the button _+ Create Your First User_ or _+ Create User_ if you have already created some user(s).
+Log in to Auth0 [Dashboard](https://manage.auth0.com/), and then go to the section _Users_ at the right menu. Click the button _+ Create Your First User_ or _+ Create User_ if you have already created some user(s).
 
 ![Create Auth0 App](img/Auth0-User-Init.png)
 
@@ -29,11 +29,11 @@ So, click on a user, then switch to the tab _Details_ and scroll down to the sec
 
 ![Create Auth0 App](img/Auth0-User-Metadata.png)
 
-Now you have users with assigned roles, but how to push this information back to Web App? The `app_metadata` that includes `roles` is not a standard claim of the token `openid`. Well, the token supports standard claims as well as custom ones. You need Auth0's [Rules](https://auth0.com/docs/rules) to add a custom claim to your ID Token.
+Now you have users with assigned roles, but how to push this information back to Web App? The `app_metadata` that includes `roles` is not a standard claim of the token `openid`. Well, the token supports standard claims as well as custom ones. You need Auth0 [Rules](https://auth0.com/docs/rules) to add a custom claim to your ID Token.
 
 ### Rules
 
-In the Auth0's [Dashboard](https://manage.auth0.com/), go to the section _Rules_ at the right menu. Click the button _+ Create your First Rule _ or _+ Create Rule_ if you have already created some rule(s).
+In the Auth0 [Dashboard](https://manage.auth0.com/), go to the section _Rules_ at the right menu. Click the button _+ Create your First Rule _ or _+ Create Rule_ if you have already created some rule(s).
 
 ![Create Auth0 App](img/Auth0-Rule-Init.png)
 
@@ -62,7 +62,7 @@ function (user, context, callback)
 > The `https://olegburov.com/roles` is just a namespace for a custom claim. It could be whatever you want, unless it intersects with existent claim.
 
 > **<p>IMPORTANT</p>**
-> If something doesn't work the way you expected, use the extension `Real-time Webtask Logs` to debug Auth0's Rules. Use the button _Install Real-Time Logs_ or go the section _Extensions_ and search for it there.
+> If something doesn't work the way you expected, use the extension `Real-time Webtask Logs` to debug Auth0 Rules. Click the button _Install Real-Time Logs_ or go the section _Extensions_ and search for it there.
 
 ## Visual Studio
 
