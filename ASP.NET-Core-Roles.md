@@ -1,4 +1,4 @@
-The last step to configure the Web App is adding authorization. After Auth0 checks a user identity and returns back the token with claims, a user gets authenticated in the app. But what can s\he do inside the app? This is what authorization can answer on.
+The last step to configure the Web App is adding authorization. After Auth0 checks a user identity and returns the token with claims, a user gets authenticated in the app. But what can s\he do inside the app? This is what authorization can answer on.
 
 The idea here is that different users or better to say group of users do different stuff inside the app. For this purpose, you need to define roles. Where each role will grand different access rights to users.
 
@@ -37,7 +37,7 @@ In the Auth0 [Dashboard](https://manage.auth0.com/), go to the section _Rules_ a
 
 ![Create Auth0 App](img/Auth0-Rule-Init.png)
 
-Use the template `empty rule`, and add the following code.
+Use the template `empty rule` and add the following code.
 
 ```js
 function (user, context, callback)
