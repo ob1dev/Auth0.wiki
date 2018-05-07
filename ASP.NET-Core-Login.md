@@ -2,7 +2,7 @@ Now let's add functionality that will sign a user in and out.
 
 ## Visual Studio
 
-#### Add Controller
+### Add Controller
 
 Create a new class `AccountController` under the folder `Controllers`, with two actions `Signin` and `Signout`.
 
@@ -35,7 +35,7 @@ public class AccountController : Controller
 > **<p>NOTE</p>**
 > In the method `Startup.ConfigureServices`, I set the option `LoginPath` to value `/Account/Signin`. That's because the default path is `/Account/Login`, but I need it to be `/Account/Signin`.
 
-#### Add Partial View
+### Add Partial View
 
 Create a new partial view `_LoginPartial` under the folder `Views\Shared`, to render Sign in and Sign out links/buttons.
 
@@ -57,7 +57,7 @@ else
 }
 ```
 
-#### Insert Partial View
+### Insert Partial View
 
 Modify the view `_Layout` under the folder `Views\Shared`, to insert the partial view `_LoginPartial`.
 

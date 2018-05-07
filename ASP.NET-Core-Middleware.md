@@ -4,7 +4,7 @@ Here you will do a major part of wiring up the Auth0. You will start with adding
 
 In the file `Startup.cs`, modify the method `ConfigureServices` as shown below:
 
-#### Add Authentication middleware
+### Add Authentication middleware
 
 The method `AddAuthentication` registers the authentication services. It specifies the `DefaultAuthenticateScheme`, `DefaultSignInScheme` and `DefaultChallengeScheme` as the cookies. What this means is that when ASP.NET Core checks whether a user is authenticated, it will use the cookie authentication handler, which you need to register next.
 
@@ -26,7 +26,7 @@ public void ConfigureServices(IServiceCollection services)
 }
 ```
 
-#### Add Cookie middleware
+### Add Cookie middleware
 
 The method `AddCookie` registers the cookie authentication handler.
 
@@ -46,7 +46,7 @@ public void ConfigureServices(IServiceCollection services)
 }
 ```
 
-#### Add OpenIdConnect middleware
+### Add OpenIdConnect middleware
 
 The method `AddOpenIdConnect` registers the OpenID Connect authentication handler.
 
