@@ -24,7 +24,7 @@ Previously the Web App asked Auth0 for the scope `openid` only. As a result, it 
 
 ## Visual Studio
 
-### Add Scopes
+### Add scopes
 
 Now we need the Web App to ask for additional scopes such as `profile` and `email`. As a result, the token `id_token` will contain the following claims in addition to the `iss`, `sub`, `aud`, `exp` and `iat` ones.
 
@@ -86,7 +86,7 @@ public void ConfigureServices(IServiceCollection services)
 }
 ```
 
-### Modify Login Partial View
+### Modify Login partial view
 
 Modify partial view `_LoginPartial` under the folder `Views\Shared`, to render a user's name and picture, as well as a link to profile page, which you will add a bit later.
 
@@ -117,7 +117,7 @@ else
 }
 ```
 
-### Add Model
+### Add model
 
 Create a new class `UserProfileModel` under the folder `Models` as shown below.
 
@@ -131,7 +131,7 @@ public class UserProfileModel
 }
 ```
 
-### Add View
+### Add view
 
 Create a new view `Profile` under the folder `Views\Account`, to render a user's profile.
 
@@ -156,7 +156,7 @@ Create a new view `Profile` under the folder `Views\Account`, to render a user's
 </p>
 ```
 
-### Modify Account Controller
+### Modify Account controller
 
 Modify the class `AccountController` under the folder `Controllers`, by adding a new action `Profile`.
 

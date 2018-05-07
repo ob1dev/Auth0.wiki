@@ -26,7 +26,7 @@ public void ConfigureServices(IServiceCollection services)
 }
 ```
 
-### Add Cookie middleware
+#### Add Cookie handler
 
 The method `AddCookie` registers the cookie authentication handler.
 
@@ -46,7 +46,7 @@ public void ConfigureServices(IServiceCollection services)
 }
 ```
 
-### Add OpenIdConnect middleware
+#### Add OpenIdConnect handler
 
 The method `AddOpenIdConnect` registers the OpenID Connect authentication handler.
 
@@ -100,7 +100,7 @@ public void ConfigureServices(IServiceCollection services)
 }
 ```
 
-### Enable Authentication
+### Enable Authentication service
 
 In the file `Startup.cs`, modify the method `Configure` as shown below.
 

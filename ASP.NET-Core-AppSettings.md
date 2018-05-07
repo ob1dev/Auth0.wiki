@@ -1,4 +1,4 @@
-When creating Application in Auth0 dashboard you copied values of the fields _Domain_, _Client ID_ and _Client Secret_. Now this is where you need them.
+When creating Application in Auth0 Dashboard you copied values of the fields _Domain_, _Client ID_ and _Client Secret_. Now this is where you need them.
 
 ## Visual Studio
 

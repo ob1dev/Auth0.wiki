@@ -66,7 +66,7 @@ function (user, context, callback)
 
 ## Visual Studio
 
-### Map Custom Claim 
+### Map custom claim 
 
 In the file `Startup.cs`, modify the method `ConfigureServices` as shown below to tell the OpenID Connect middleware, which claim has the roles.
 
@@ -83,7 +83,7 @@ public void ConfigureServices(IServiceCollection services)
 }  
 ```
 
-### Add View
+### Add view
 
 Create a new view `AccessDenied` under the folder `Views\Account`, to render it for a user, which isn't authorized or don't have a required role (access right).
 
@@ -129,7 +129,7 @@ public class AccountController : Controller
 > **<p>NOTE</p>**
 > For more information about the attribute `Authorize` read [here](https://docs.microsoft.com/en-us/dotnet/api/microsoft.aspnetcore.authorization.authorizeattribute).
 
-### Modify Home Controller
+### Modify Home controller
 
 Modify the class `HomeController` under the folder `Controllers`, by decorating the actions with attribute `Authorize`. Just like you did before for in the class `AccountController`, but this time using specific roles.
 
@@ -174,7 +174,7 @@ public class HomeController : Controller
 }
 ``` 
 
-### Modify Index View
+### Modify Index view
 
 Let's say you want to show some menu items or buttons or simple a piece of HTML to a user with specific role. You still can do this even with Razor Views.
 
