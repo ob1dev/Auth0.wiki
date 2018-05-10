@@ -1,4 +1,4 @@
-Before you get started, make sure you have Visual Studio 2017 `v15.7.0` or higher and ASP.NET Core 2.1 with .NET Core 2.1. Both come with `.NET Core SDK 2.1.300-preview2` or higher.
+Before you get started, make sure you have Visual Studio 2017 `v15.7.0` or higher and ASP.NET Core 2.1 with .NET Core 2.1. Both come with `.NET Core SDK 2.1.300-rc1` or higher.
 
 You can download Visual Studio and .NET Core SDK here https://www.microsoft.com/net/download/windows
 
