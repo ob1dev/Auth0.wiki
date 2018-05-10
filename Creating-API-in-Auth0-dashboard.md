@@ -31,7 +31,7 @@ In the tab _Settings_, copy and save value of the field `Identifier`. You will n
 
 * **Identifier**: `https://onegit-webapi.azurewebsites.net/api/`
 
-![Domain, Client ID and Client Secret](img/Auth0-Api-Settings.png)
+![Domain, Client ID and Client Secret](img/Auth0-API-Settings.png)
 
 ## What's next?
 
