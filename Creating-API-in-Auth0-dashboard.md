@@ -10,7 +10,7 @@ To create Auth0 API, log in to Auth0 [Dashboard](https://auth0.com/docs/dashboar
 
 After a new application is created, switch to the tab _Scopes_.
 
-### Step 2: Add Auth0 API Scopes
+### Step 2: Add Scopes
 
 In the tab _Scopes_, add the following scopes for Web API, which will behave as access rights for different actions.
 
@@ -25,7 +25,7 @@ In the tab _Scopes_, add the following scopes for Web API, which will behave as 
 
 After scopes are created, switch to the tab _Settings_.
 
-### Step 3: Copy Auth0 API Identifier
+### Step 3: Copy Identifier
 
 In the tab _Settings_, copy and save value of the field `Identifier`. You will need it for the next step.
 
