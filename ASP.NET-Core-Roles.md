@@ -4,11 +4,11 @@ The idea here is that different users or better to say group of users do differe
 
 I used a hardcoded list of the roles `viewer`, `editor` and `admin`. And I assigned one of these roles to the following users, which I defined in Auth0.
 
-| User                 | Role     |
-| -------------------- | -------- |
-| viewer@olegburov.com | `viewer` |
-| editor@olegburov.com | `editor` |
-| admin@olegburov.com  | `admin`  |
+| User                 | Role   |
+| -------------------- | ------ |
+| viewer@olegburov.com | viewer |
+| editor@olegburov.com | editor |
+| admin@olegburov.com  | admin  |
 
 To keep information which role(s) is assigned to the above users, you will use Auth0 [Metadata](https://auth0.com/docs/metadata).
 

@@ -21,7 +21,7 @@ In my case I set them as:
 
 ![Allowed Callback and Logout URLs](img/Auth0-App-Settings-01.png)
 
-When you get done with those fields, copy and save values of the following fields. You will need these values for the next step.
+When you get done with those fields, copy and save values of the following fields. You will need them for the next step.
 
 * **Domain**: `olegburov.auth0.com`
 * **Client ID**: `vRmDy1JB5sN1j6OqyKP5obij6C4s6BcW`
