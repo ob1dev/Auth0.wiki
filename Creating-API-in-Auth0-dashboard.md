@@ -6,7 +6,7 @@ An Auth0 API will represent the Web API (green box) and allow use of Auth0 for a
 
 To create Auth0 API, log in to Auth0 [Dashboard](https://auth0.com/docs/dashboard) at the URL https://manage.auth0.com/. Then go to the section _APIs_ at the right menu. Click the button _+ Create API_.
 
-![Create Auth0 App](img/Auth0-API-Init.PNG)
+![Create Auth0 App](img/Auth0-API-Init.png)
 
 After a new application is created, switch to the tab _Scopes_.
 
@@ -21,7 +21,7 @@ In the tab _Scopes_, add the following scopes for Web API, which will behave as 
 | update:repositories | Edit existent repositories.   |
 | delete:repositories | Delete existent repositories. |
 
-![Create Auth0 App](img/Auth0-API-Scopes.PNG)
+![Create Auth0 App](img/Auth0-API-Scopes.png)
 
 After scopes are created, switch to the tab _Settings_.
 
