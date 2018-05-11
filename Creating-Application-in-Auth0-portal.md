@@ -31,4 +31,4 @@ When you get done with those fields, copy and save values of the following field
 
 ## What's next?
 
-[[Setting up ASP.NET Core WebApp]]
+[[Setting up ASP.NET Core Web App]]

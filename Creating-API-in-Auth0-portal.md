@@ -35,4 +35,4 @@ In the tab _Settings_, copy and save value of the field `Identifier`. You will n
 
 ## What's next?
 
-[[Setting up ASP.NET Core WebApi]]
+[[Setting up ASP.NET Core Web API]]
