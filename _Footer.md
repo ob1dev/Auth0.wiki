@@ -1,1 +1,1 @@
-[[Home]] | [Web App](https://onegit-webapp.azurewebsites.net/) | [Web API](https://onegit-webapi.azurewebsites.net/) | [Auth0](http://auth0.com) | [Auth0 Dashboard](https://manage.auth0.com/) 
+[[Home]] | [Web App](https://onegit-webapp.azurewebsites.net/) | [Web API](https://onegit-webapi.azurewebsites.net/) | [Auth0](http://auth0.com) | [Auth0 Portal](https://manage.auth0.com/) 
