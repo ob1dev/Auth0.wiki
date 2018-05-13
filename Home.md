@@ -21,3 +21,4 @@ The solution will include ASP.NET Core Web Application (blue box) and ASP.NET Co
 1. [[Creating API in Auth0 portal]]
 1. [[Setting up ASP.NET Core Web API]]
    - [[Web API - Init]]
+   - [[Web API - AppSettings]]
