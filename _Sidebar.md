@@ -14,3 +14,4 @@
 1. [[Setting up ASP.NET Core Web API]]
    - [[Web API - Init]]
    - [[Web API - AppSettings]]
+   - [[Web API - Middleware]]
