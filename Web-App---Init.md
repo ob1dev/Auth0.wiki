@@ -17,4 +17,4 @@ In the dialog box `New ASP.NET Core Web Application`, use the template `Web Appl
 
 ## What's next?
 
-[[ASP.NET-Core-AppSettings]]
+[[Web App - AppSettings]]

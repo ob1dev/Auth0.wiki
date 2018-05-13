@@ -80,4 +80,4 @@ Modify the view `_Layout` under the folder `Views\Shared`, to insert the partial
 
 ## What's next?
 
-[[ASP.NET Core Profile]]
+[[Web App - Profile]]

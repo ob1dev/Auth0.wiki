@@ -31,4 +31,4 @@ Pay attention to the syntax for the field `Name`. It's `{Section-Name}:{Setting-
 
 ## What's next?
 
-[[ASP.NET Core Middleware]]
+[[Web App - Middleware]]
