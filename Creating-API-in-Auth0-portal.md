@@ -27,7 +27,7 @@ After scopes are created, switch to the tab _Settings_.
 
 ### Step 3: Copy Identifier
 
-In the tab _Settings_, copy and save value of the field `Identifier`. You will need it for the next step.
+In the tab _Settings_, copy and save value of the field _Identifier_. You will need it for the next step.
 
 * **Identifier**: `https://onegit-webapi.azurewebsites.net/api/`
 
