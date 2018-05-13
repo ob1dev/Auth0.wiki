@@ -10,4 +10,4 @@ Auth0 is an Identity-as-a-Service (IDaaS) provider. Auth0 provides customers wit
 
 ## What's next?
 
-[[Creating Application in Auth0 dashboard]]
+[[Creating Application in Auth0 portal]]

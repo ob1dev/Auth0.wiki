@@ -4,7 +4,7 @@ An Auth0 application will represent the Web App (blue box) and allow use of Auth
 
 ### Step 1: Create Auth0 Application 
 
-To create Auth0 application, log in to Auth0 [Dashboard](https://auth0.com/docs/dashboard) at the URL https://manage.auth0.com/. Then go to the section _Applications_ at the right menu. Click the button _+ Create Application_.
+To create Auth0 application, log in to Auth0 Portal at the URL https://manage.auth0.com/. Then go to the section _Applications_ at the right menu. Click the button _+ Create Application_.
 
 ![Create Auth0 App](img/Auth0-App-Init.PNG)
 

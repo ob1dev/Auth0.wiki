@@ -15,11 +15,11 @@ To keep information which role(s) is assigned to the above users, you will use A
 > **<p>IMPORTANT</p>**
 > You don't have to hardcode users and/or roles. In Auth0 you can dynamically create custom roles and assign them to users using Auth0 [Rules](https://auth0.com/docs/rules) or [Management API](https://auth0.com/docs/metadata/apis).
 
-## Auth0 Dashboard
+## Auth0 Portal
 
 ### Users and Roles
 
-Log in to Auth0 [Dashboard](https://manage.auth0.com/), and then go to the section _Users_ at the right menu. Click the button _+ Create Your First User_ or _+ Create User_ if you have already created some user(s).
+Log in to Auth0 [Portal](https://manage.auth0.com/), and then go to the section _Users_ at the right menu. Click the button _+ Create Your First User_ or _+ Create User_ if you have already created some user(s).
 
 ![Create Auth0 App](img/Auth0-User-Init.png)
 
@@ -33,7 +33,7 @@ Now you have users with assigned roles, but how to push this information back to
 
 ### Rules
 
-In the Auth0 [Dashboard](https://manage.auth0.com/), go to the section _Rules_ at the right menu. Click the button _+ Create your First Rule _ or _+ Create Rule_ if you have already created some rule(s).
+In the Auth0 [Portal](https://manage.auth0.com/), go to the section _Rules_ at the right menu. Click the button _+ Create your First Rule _ or _+ Create Rule_ if you have already created some rule(s).
 
 ![Create Auth0 App](img/Auth0-Rule-Init.png)
 
@@ -220,4 +220,4 @@ else
 
 ## What's next?
 
-[[Creating API in Auth0 dashboard]]
+[[Creating API in Auth0 portal]]
