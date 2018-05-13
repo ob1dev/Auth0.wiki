@@ -34,12 +34,11 @@ The method `AddCookie` registers the cookie authentication handler.
 public void ConfigureServices(IServiceCollection services)
 {
   ...
-
   services.AddAuthentication(options =>
   {
     ...
-  });  
-  .AddCookie(options => options.LoginPath = "/Account/Signin")
+  })  
+  .AddCookie(options => options.LoginPath = "/Account/Signin");
 
   services.AddMvc().SetCompatibilityVersion(CompatibilityVersion.Version_2_1);
   ...
