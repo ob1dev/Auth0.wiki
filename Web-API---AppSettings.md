@@ -8,7 +8,7 @@ In the files `appsettings.json` and `appsettings.Development.json`, add the foll
 {
   "Auth0": {
     "Domain": "olegburov.auth0.com",
-    "ApiIdentifier": "http://localhost:44359/api/repositories"
+    "ApiIdentifier": "https://onegit-webapi.azurewebsites.net/api/"
   }
 }
 ```
