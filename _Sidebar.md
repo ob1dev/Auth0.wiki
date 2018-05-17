@@ -15,3 +15,4 @@
    - [[Web API - Init]]
    - [[Web API - AppSettings]]
    - [[Web API - Middleware]]
+   - [[Web API - Authorization]]

@@ -23,3 +23,4 @@ The solution will include ASP.NET Core Web Application (blue box) and ASP.NET Co
    - [[Web API - Init]]
    - [[Web API - AppSettings]]
    - [[Web API - Middleware]]
+   - [[Web API - Authorization]]
