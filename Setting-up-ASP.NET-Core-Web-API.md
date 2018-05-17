@@ -1,6 +1,6 @@
 Now you need to create the Web API (green box) and wire it up with Auth0 (orange box). 
 
-![Auth0 and Web App](img/Auth0-WebApi.png)
+![](img/Auth0-WebApi.png)
 
 ### Step 1: Create ASP.NET Core 2.1 Web API
 

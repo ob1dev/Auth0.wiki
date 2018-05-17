@@ -27,7 +27,7 @@ If you're going to deploy the Web App to [Azure App Service](https://azure.micro
 
 Pay attention to the syntax for the field `Name`. It's `{Section-Name}:{Setting-Name}`. For example, if you want to overwrite the setting `Domain` under the section `Auth0`, you must put it as `Auth0:Domain` and then its value in a dedicated field.
 
-![Auth0 and Web App](img/AzureAppService-App.png)
+![](img/AzureAppService-App.png)
 
 ## What's next?
 

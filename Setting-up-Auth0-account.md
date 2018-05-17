@@ -2,7 +2,7 @@ Before you start you need Auth0 account. If you don't have one, go to [https://a
 
 Moreover, you can participate in the Open Source Program (if you qualified) and get all the features for free.
 
-![Auth0 and Web App](img/Auth-Pricing.png)
+![](img/Auth-Pricing.png)
 
 ## What is Auth0?
 

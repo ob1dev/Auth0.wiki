@@ -4,7 +4,7 @@ This wiki will cover detailed information about integration [Auth0](https://auth
 
 The solution will include ASP.NET Core Web Application (blue box) and ASP.NET Core Web API (green box). The authentication and authorization will be handled by Auth0 (orange box).
 
-![Auth0 and Web App](img/Schema.png)
+![](img/Schema.png)
 
 ## Getting Started
 

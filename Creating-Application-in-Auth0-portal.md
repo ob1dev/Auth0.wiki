@@ -1,12 +1,12 @@
 An Auth0 application will represent the Web App (blue box) and allow use of Auth0 for authentication. 
 
-![Auth0 and Web App](img/Auth0-WebApp.png)
+![](img/Auth0-WebApp.png)
 
 ### Step 1: Create Auth0 Application 
 
 To create Auth0 application, log in to Auth0 Portal at the URL https://manage.auth0.com/. Then go to the section _Applications_ at the right menu. Click the button _+ Create Application_.
 
-![Create Auth0 App](img/Auth0-App-Init.PNG)
+![](img/Auth0-App-Init.PNG)
 
 After a new application is created, switch to the tab _Settings_.
 
@@ -19,7 +19,7 @@ In my case I set them as:
 * **Allowed Callback URLs**: `https://onegit-webapp.azurewebsites.net/signin-auth0`
 * **Allowed Logout URLs**: `https://onegit-webapp.azurewebsites.net, https://onegit-webapp.azurewebsites.net/Home`
 
-![Allowed Callback and Logout URLs](img/Auth0-App-Settings-01.png)
+![](img/Auth0-App-Settings-01.png)
 
 When you get done with those fields, copy and save values of the following fields. You will need them for the next step.
 
@@ -27,7 +27,7 @@ When you get done with those fields, copy and save values of the following field
 * **Client ID**: `vRmDy1JB5sN1j6OqyKP5obij6C4s6BcW`
 * **Client Secret**: `uhPo80PC1GB3ZJsIzbO61-DDmUjb3W6BNtOZpBeSUmsthosE_9zdrz2GY73OCdTg`
 
-![Domain, Client ID and Client Secret](img/Auth0-App-Settings-02.png)
+![](img/Auth0-App-Settings-02.png)
 
 ## What's next?
 

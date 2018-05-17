@@ -1,6 +1,6 @@
 Now you need to create the Web App (blue box) and wire it up with Auth0 (orange box). 
 
-![Auth0 and Web App](img/Auth0-WebApp.png)
+![](img/Auth0-WebApp.png)
 
 ### Step 1: Create ASP.NET Core 2.1 Web Application
 

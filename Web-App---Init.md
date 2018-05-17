@@ -6,11 +6,11 @@ You can download Visual Studio and .NET Core SDK here https://www.microsoft.com/
 
 In Visual Studio 2017, create a new project `ASP.NET Core Web Application`.
 
-![Auth0 and Web App](img/VS-App-Init-01.png)
+![](img/VS-App-Init-01.png)
 
 In the dialog box `New ASP.NET Core Web Application`, use the template `Web Application (Model-View-Controller)`.
 
-![Auth0 and Web App](img/VS-App-Init-02.png)
+![](img/VS-App-Init-02.png)
 
 > **<p>NOTE</p>**
 > Keep the Authentication settings with the default value of `No Authentication`. You will bring all necessary components later.

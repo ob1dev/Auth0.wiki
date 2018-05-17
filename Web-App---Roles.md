@@ -21,13 +21,13 @@ To keep information which role(s) is assigned to the above users, you will use A
 
 Log in to Auth0 [Portal](https://manage.auth0.com/), and then go to the section _Users_ at the right menu. Click the button _+ Create Your First User_ or _+ Create User_ if you have already created some user(s).
 
-![Create Auth0 App](img/Auth0-User-Init.png)
+![](img/Auth0-User-Init.png)
 
 After you're done with creating three users, go through each of them and add a custom metadata.
 
 So, click on a user, then switch to the tab _Details_ and scroll down to the section _Metadata_. Add a new entry `roles` and assigned one of the roles (`viewer`, `editor` and `admin`).
 
-![Create Auth0 App](img/Auth0-User-Metadata.png)
+![](img/Auth0-User-Metadata.png)
 
 Now you have users with assigned roles, but how to push this information back to Web App? The `app_metadata` that includes `roles` is not a standard claim of the token `openid`. Well, the token supports standard claims as well as custom ones. You need Auth0 [Rules](https://auth0.com/docs/rules) to add a custom claim to your ID Token.
 
@@ -35,7 +35,7 @@ Now you have users with assigned roles, but how to push this information back to
 
 In the Auth0 [Portal](https://manage.auth0.com/), go to the section _Rules_ at the right menu. Click the button _+ Create your First Rule _ or _+ Create Rule_ if you have already created some rule(s).
 
-![Create Auth0 App](img/Auth0-Rule-Init.png)
+![](img/Auth0-Rule-Init.png)
 
 Use the template `empty rule` and add the following code.
 
