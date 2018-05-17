@@ -19,8 +19,6 @@ For more information see [[Web API - AppSettings]]
 
 ### Step 3: Add Authentication middleware
 
-How to check if the token is valid with the standard ASP.NET Core JWT middleware
-
 To restrict access to Web API endpoints wire it up with Auth0, so that ASP.NET Core checks the incoming HTTP requests for valid authorization information. The authorization information is stored in the _JSON Web Token_ (JWT) created for Auth0 user and needs to be sent in the header `Authorization`. To see if the token is valid, ASP.NET Core checks it against the [JSON Web Key Set (JWKS)](https://auth0.com/docs/jwks) for your Auth0 account. 
 
 > **<p>NOTE</p>**

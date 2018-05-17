@@ -218,6 +218,8 @@ else
 }
 ``` 
 
+## Summary
+
 ## What's next?
 
 [[Creating API in Auth0 portal]]
