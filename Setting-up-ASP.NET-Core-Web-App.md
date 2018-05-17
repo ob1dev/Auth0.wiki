@@ -20,7 +20,9 @@ For more information see [[Web App - AppSettings]]
 
 ### Step 3: Add Authentication middleware
 
-ASP.NET Core Team has done a terrific job. To wire up Auth0 with Web App is so easy.  What you need to do is just configure Authentication middleware as a service using the OpenID Connect protocol, and then enable it. That's it!
+To restrict access to Web App enable authentication in your ASP.NET Core application using [Auth0 Universal Login](https://auth0.com/docs/hosted-pages/login).
+
+ASP.NET Core Team has done a terrific job. To wire up Auth0 with Web App is so easy. What you need to do is just configure Authentication middleware as a service using the OpenID Connect protocol, and then enable it. That's it!
 
 For more information see [[Web App - Middleware]]
 
