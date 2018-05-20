@@ -46,4 +46,4 @@ For more information see [[Web App - Roles]]
 
 ## What's next?
 
-[[Creating API in Auth0 dashboard]]
+[[Creating API in Auth0 portal]]
