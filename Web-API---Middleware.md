@@ -1,10 +1,10 @@
-As you wired up the Auth0 with the Web App, now you need to do same, but with the Web API. You will start with adding authentication service to the service container, which makes it available within the Web App, and then enabling the authentication itself.
+As you wired up the Auth0 with the Web App, now you need to do same, but with the Web API. You will start with adding authentication service to the service container, which makes it available within the Web API, and then enabling the authentication itself.
 
 ## Visual Studio
 
 In the file `Startup.cs`, modify the method `ConfigureServices` as shown below:
 
-### Add Authentication middleware
+### Add Authentication service
 
 The method `AddAuthentication` registers the authentication services. But this time, it specifies the `DefaultAuthenticateScheme` and `DefaultChallengeScheme` as the JWT Bearer. What this means is that when ASP.NET Core checks whether a request is authenticated, it will use the JWT Bearer handler, which you need to register next.
 
@@ -45,7 +45,7 @@ public void ConfigureServices(IServiceCollection services)
 }
 ```
 
-### Enable Authentication service
+### Enable Authentication middleware
 
 In the file `Startup.cs`, modify the method `Configure` as shown below.
 
