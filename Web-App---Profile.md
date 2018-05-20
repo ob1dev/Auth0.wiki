@@ -178,6 +178,7 @@ public class AccountController : Controller
   }
 }
 ```
+
 > **<p>IMPORTANT</p>**
 > As you can see, the model is populated using claims, as well as the value of the `id_token` itself. The reason why I want to render the token, is because I want you to pass its encoded value to https://jwt.io/ and examine the decoded parts - Header (algorithm & token type), Payload (Data) and Verify Signature.
 > If you add or remove scopes `profile`, `email` or other, you will see how the list of claims is changed in the section `Payload`.

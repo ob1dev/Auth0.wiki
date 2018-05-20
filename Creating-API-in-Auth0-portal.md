@@ -12,7 +12,7 @@ After a new application is created, switch to the tab _Scopes_.
 
 ### Step 2: Add Scopes
 
-In the tab _Scopes_, add the following scopes for Web API, which will behave as access rights for different actions.
+In the tab _Scopes_, add the following scopes for Web API, which will behave as access rights for different endpoints.
 
 | Name                | Description                   |
 | ------------------- | ----------------------------- |
