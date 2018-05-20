@@ -78,6 +78,10 @@ Modify the view `_Layout` under the folder `Views\Shared`, to insert the partial
   </foote
 ```
 
+## Summary
+
+Now the Web App can sing in and sign out a user delegating the heavy work to Auth0. In the following tutorial, you'll learn how to protect pages for non-authorized and authorized user based on a user's role.
+
 ## What's next?
 
 [[Web App - Profile]]

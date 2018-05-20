@@ -27,6 +27,10 @@ Pay attention to the syntax for the field `Name`. It's `{Section-Name}:{Setting-
 
 ![](img/AzureAppService-Api.png)
 
+## Summary
+
+Now the Web API has all Auth0 API configuration to start using it. In the next tutorial, you'll begin looking at more advanced topics by using Authentication middleware, which will handle relation between Web API and Auth0.
+
 ## What's next?
 
 [[Web API - Middleware]]

@@ -118,6 +118,10 @@ public void Configure(IApplicationBuilder app, IHostingEnvironment env)
 }
 ```
 
+## Summary
+
+You now have configured Auth0 as Identity Provider service in the Web App. Where ASP.NET Core uses Open ID Connect to authenticate a user via Auth0 and stores its authentication information in the cookies. In the following tutorial, you'll learn more about how to use it.
+
 ## What's next?
 
 [[Web App - Login]]

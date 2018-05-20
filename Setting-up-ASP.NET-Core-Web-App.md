@@ -44,6 +44,10 @@ To add authentication based on custom roles are already built-in. What you need 
 
 For more information see [[Web App - Roles]]
 
+## Summary
+
+You now have a complete Web App that delegates authentication and authorization to Auth0. When a user requests a protected page or ask directly to sign in, the Web App redirects the user to Auth0. Once Auth0 authenticates user and authorize application, it redirects the user back to Web App. At the end of the flow, the Web App gets the _ID Token_ with a set of claims (based on the tokens `id_token`, `profile` and `email`), which have a user related information. In the next tutorial you'll expand the functionality by adding Auth0 API in addition to Auth Application.
+
 ## What's next?
 
 [[Creating API in Auth0 portal]]

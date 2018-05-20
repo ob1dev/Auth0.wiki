@@ -220,6 +220,8 @@ else
 
 ## Summary
 
+You've now used data to protect pages based on user's role, which Web App obtains from Auth0. In the following tutorial, you'll learn more about accessing a user's related data.
+
 ## What's next?
 
 [[Creating API in Auth0 portal]]

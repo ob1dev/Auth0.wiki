@@ -33,6 +33,10 @@ In the tab _Settings_, copy and save value of the field _Identifier_. You will n
 
 ![](img/Auth0-API-Settings.png)
 
+## Summary
+
+You've now created a Auth0 API, which will protect API endpoints using the _Access Token_. In the following tutorial, you'll learn how to create ASP.NET Core API and configure it to use Auth0.
+
 ## What's next?
 
 [[Setting up ASP.NET Core Web API]]

@@ -130,6 +130,8 @@ public class RepositoriesController : Controller
 
 ## Summary
 
+You've now used scopes from the Bearer token to protect endpoints. In the following tutorial, you'll learn more about obtaining the _Access Token_ from Auth0 in Web App and send authorized requests to Web API.
+
 ## What's next?
 
 [[Marrying Web App and Web API]]

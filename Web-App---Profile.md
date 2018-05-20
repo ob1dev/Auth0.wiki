@@ -183,6 +183,10 @@ public class AccountController : Controller
 > As you can see, the model is populated using claims, as well as the value of the `id_token` itself. The reason why I want to render the token, is because I want you to pass its encoded value to https://jwt.io/ and examine the decoded parts - Header (algorithm & token type), Payload (Data) and Verify Signature.
 > If you add or remove scopes `profile`, `email` or other, you will see how the list of claims is changed in the section `Payload`.
 
+## Summary
+
+You have now completed the integrating Auth0 with Web App. You have learned how to add additional scopes, such as `profile` and `email` to including more user's related data into the _ID Token_, as well as how to read claims from the token. In the next tutorial you'll expand the functionality by adding Auth0 API in addition to Auth Application.
+
 ## What's next?
 
 [[Web App - Roles]]

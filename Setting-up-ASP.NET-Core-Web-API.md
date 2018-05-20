@@ -34,6 +34,10 @@ To make sure that the _Access Token_ contains the correct scope, use the Policy-
 
 For more information see [[Web API - Authorization]]
 
+## Summary
+
+You now have a complete Web API with protected endpoints and delegated authorization to Auth0. When endpoint is requested, the Web API check the header `Authorization` for JWT Bearer token and validate it with the Issuer - Auth0. At the end of the flow, the Web API extracts scopes with access rights from the _Access Token_ and accept access to protected endpoints if condition is satisfied. The next tutorial shows how to obtain the _Access Token_ for specific Web API when authenticate a user at Auth0.
+
 ## What's next?
 
 [[Marrying Web App and Web API]]

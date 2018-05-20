@@ -29,6 +29,10 @@ Pay attention to the syntax for the field `Name`. It's `{Section-Name}:{Setting-
 
 ![](img/AzureAppService-App.png)
 
+## Summary
+
+Now the Web App has all Auth0 Application configuration to start using it. In the next tutorial, you'll begin looking at more advanced topics by using Authentication middleware, which will handle relation between Web App and Auth0.
+
 ## What's next?
 
 [[Web App - Middleware]]

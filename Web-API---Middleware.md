@@ -71,6 +71,10 @@ public void Configure(IApplicationBuilder app, IHostingEnvironment env)
 }
 ```
 
+## Summary
+
+You now have configured Auth0 as Identity Provider service in the Web API. Where ASP.NET Core uses JWT Bearer token to authenticate a user's permission and validate the token with Auth0 Issuer. In the following tutorial, you'll learn how to protect API endpoints using user's granted scopes.
+
 ## What's next?
 
 [[Web API - Authorization]]

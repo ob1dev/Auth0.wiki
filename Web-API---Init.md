@@ -15,6 +15,10 @@ In the dialog box `New ASP.NET Core Web Application`, use the template `API`.
 > **<p>NOTE</p>**
 > Keep the Authentication settings with the default value of `No Authentication`. You will bring all necessary components later.
 
+## Summary
+
+In this tutorial, you've seen how to create an empty ASP.NET Core API. In the next tutorial, you'll learn how to handle settings for Auth0 configuration.
+
 ## What's next?
 
 [[Web API - AppSettings]]
