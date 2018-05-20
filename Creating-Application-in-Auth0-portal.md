@@ -29,6 +29,10 @@ When you get done with those fields, copy and save values of the following field
 
 ![](img/Auth0-App-Settings-02.png)
 
+## Summary
+
+You've now created a Auth0 application, which will do authentication and authorization for you. In the following tutorial, you'll learn how to create ASP.NET Core Web Application and configure it to use Auth0.
+
 ## What's next?
 
 [[Setting up ASP.NET Core Web App]]
