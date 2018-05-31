@@ -208,7 +208,9 @@ authorization: Bearer {your-access-token-here}
 
 You've now configured the Web App to obtain the _Access Token_ for specific Web API, and set up the rule to return a set of scopes based on user's role. Now the Web App has everything to start sending requests to protected Web API endpoints by signing them with JWT Bearer token.
 
-I used the [HTTPClient factory](https://blogs.msdn.microsoft.com/webdev/2018/02/28/asp-net-core-2-1-preview1-introducing-httpclient-factory/) to wrap Web API endpoints. You can implementation details [here](https://github.com/olegburov/Auth0/blob/master/src/OneGit.Web/Services/RepositoryClient.cs).
+I used the [HTTPClient factory](https://blogs.msdn.microsoft.com/webdev/2018/02/28/asp-net-core-2-1-preview1-introducing-httpclient-factory/) to wrap Web API endpoints. You can see implementation details [here](https://github.com/olegburov/Auth0/blob/master/src/OneGit.Web/Services/RepositoryClient.cs).
+
+And I used [Swagger](https://docs.microsoft.com/en-us/aspnet/core/tutorials/web-api-help-pages-using-swagger?view=aspnetcore-2.1) for Web API to make it easy for exploring.
 
 ## What's next?
 
