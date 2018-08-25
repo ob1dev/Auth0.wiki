@@ -75,7 +75,7 @@ Modify the view `_Layout` under the folder `Views\Shared`, to insert the partial
   <hr />
   <footer>
     <p>&copy; 2018 - OneGit</p>
-  </foote
+  </footer>
 ```
 
 ## Summary
